@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Qavelyo — Digital Productivity Platform
 
-## Getting Started
+Qavelyo is a digital platform designed to bring together useful productivity tools in one ecosystem. It combines CV creation, link sharing, file sharing and planning features within a unified interface.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Qavelyo CV** — CV creation and management.
+- **Qavelyo Link** — Link sharing and management.
+- **Qavelyo Share** — File sharing and downloads.
+- **Planner** — Productivity and planning tools.
+- **Authentication** — User authentication and account access.
+- **Dashboard** — Centralized access to platform features.
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Supabase
+- CSS
+
+## Project Structure
+
+```text
+Qavelyo/
+├── app/
+├── components/
+├── data/
+├── lib/
+├── public/
+├── types/
+├── README.md
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Vision
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Qavelyo aims to simplify everyday digital tasks by bringing multiple practical tools together in one accessible platform.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Developer
 
-## Learn More
+**Amos N'cho**
 
-To learn more about Next.js, take a look at the following resources:
+- GitHub: [nchoamos216-cell](https://github.com/nchoamos216-cell)
+- LinkedIn: [Amos N'cho](https://www.linkedin.com/in/amos-n-cho-140436409)
+- Email: nchoamos216@gmail.com
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed with passion in Côte d'Ivoire 🇨🇮
